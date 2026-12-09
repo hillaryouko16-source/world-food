@@ -1,0 +1,923 @@
+{
+  "wp-1": {
+    "heroImage": "/src/assets/images/hero_neapolitan_pizza_1796715955630.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/prep-step-5.png",
+      "4": "/src/assets/images/hero_neapolitan_pizza_1796715955630.jpg"
+    }
+  },
+  "wp-2": {
+    "heroImage": "/src/assets/images/dish_tonkotsu_ramen_1796715954915.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/src/assets/images/dish_tonkotsu_ramen_1796715954915.jpg"
+    }
+  },
+  "wp-3": {
+    "heroImage": "/src/assets/images/dish_tacos_al_pastor_1796715955131.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/src/assets/images/dish_tacos_al_pastor_1796715955131.jpg"
+    }
+  },
+  "wp-4": {
+    "heroImage": "/src/assets/images/dish_hyderabadi_biryani_1796715956002.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/src/assets/images/dish_hyderabadi_biryani_1796715956002.jpg"
+    }
+  },
+  "wp-5": {
+    "heroImage": "/src/assets/images/dish_pad_thai_1796715956349.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/src/assets/images/dish_pad_thai_1796715956349.jpg"
+    }
+  },
+  "wp-6": {
+    "heroImage": "/src/assets/images/dish_french_croissant_1796715956395.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/src/assets/images/dish_french_croissant_1796715956395.jpg"
+    }
+  },
+  "wp-11": {
+    "heroImage": "/src/assets/images/dish_sushi_nigiri_1796717451188.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/src/assets/images/dish_sushi_nigiri_1796717451188.jpg"
+    }
+  },
+  "wp-12": {
+    "heroImage": "/src/assets/images/dish_seafood_paella_1796717450847.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/src/assets/images/dish_seafood_paella_1796717450847.jpg"
+    }
+  },
+  "wp-13": {
+    "heroImage": "/src/assets/images/dish_smash_burger_1796717451189.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/src/assets/images/dish_smash_burger_1796717451189.jpg"
+    }
+  },
+  "wp-14": {
+    "heroImage": "/src/assets/images/dish_pho_bo_1796717451648.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/src/assets/images/dish_pho_bo_1796717451648.jpg"
+    }
+  },
+  "wp-15": {
+    "heroImage": "/src/assets/images/dish_butter_chicken_1796717452090.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/src/assets/images/dish_butter_chicken_1796717452090.jpg"
+    }
+  },
+  "wp-16": {
+    "heroImage": "/src/assets/images/dish_peking_duck_1796717453436.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/src/assets/images/dish_peking_duck_1796717453436.jpg"
+    }
+  },
+  "wp-17": {
+    "heroImage": "/api/images/cache/meal-52982.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-52982.jpg"
+    }
+  },
+  "wp-22": {
+    "heroImage": "/api/images/cache/meal-53287.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53287.jpg"
+    }
+  },
+  "wp-21": {
+    "heroImage": "/api/images/cache/meal-53011.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53011.jpg"
+    }
+  },
+  "wp-18": {
+    "heroImage": "/api/images/cache/meal-53483.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53483.jpg"
+    }
+  },
+  "wp-19": {
+    "heroImage": "/api/images/cache/meal-52988.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-52988.jpg"
+    }
+  },
+  "wp-26": {
+    "heroImage": "/api/images/cache/meal-52923.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-52923.jpg"
+    }
+  },
+  "wp-20": {
+    "heroImage": "/api/images/cache/meal-53352.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53352.jpg"
+    }
+  },
+  "wp-23": {
+    "heroImage": "/api/images/cache/meal-53482.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53482.jpg"
+    }
+  },
+  "wp-25": {
+    "heroImage": "/api/images/cache/meal-52802.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-52802.jpg"
+    }
+  },
+  "wp-24": {
+    "heroImage": "/api/images/cache/meal-53527.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-53527.jpg"
+    }
+  },
+  "wp-29": {
+    "heroImage": "/api/images/cache/meal-52838.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-52838.jpg"
+    }
+  },
+  "wp-32": {
+    "heroImage": "/api/images/cache/meal-53158.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53158.jpg"
+    }
+  },
+  "wp-33": {
+    "heroImage": "/api/images/cache/meal-53019.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53019.jpg"
+    }
+  },
+  "wp-31": {
+    "heroImage": "/api/images/cache/meal-53366.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53366.jpg"
+    }
+  },
+  "wp-30": {
+    "heroImage": "/api/images/cache/meal-53218.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53218.jpg"
+    }
+  },
+  "wp-28": {
+    "heroImage": "/api/images/cache/meal-53276.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-53276.jpg"
+    }
+  },
+  "wp-34": {
+    "heroImage": "/api/images/cache/meal-53078.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53078.jpg"
+    }
+  },
+  "wp-35": {
+    "heroImage": "/api/images/cache/meal-53053.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53053.jpg"
+    }
+  },
+  "wp-27": {
+    "heroImage": "/api/images/cache/meal-53046.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53046.jpg"
+    }
+  },
+  "wp-36": {
+    "heroImage": "/api/images/cache/meal-53161.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-53161.jpg"
+    }
+  },
+  "wp-42": {
+    "heroImage": "/api/images/cache/meal-52871.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-52871.jpg"
+    }
+  },
+  "wp-44": {
+    "heroImage": "/api/images/cache/meal-53262.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53262.jpg"
+    }
+  },
+  "wp-41": {
+    "heroImage": "/api/images/cache/meal-53446.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53446.jpg"
+    }
+  },
+  "wp-43": {
+    "heroImage": "/api/images/cache/meal-53034.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53034.jpg"
+    }
+  },
+  "wp-39": {
+    "heroImage": "/api/images/cache/meal-52997.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-52997.jpg"
+    }
+  },
+  "wp-46": {
+    "heroImage": "/api/images/cache/meal-52809.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-52809.jpg"
+    }
+  },
+  "wp-37": {
+    "heroImage": "/api/images/cache/meal-52821.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-52821.jpg"
+    }
+  },
+  "wp-45": {
+    "heroImage": "/api/images/cache/meal-53452.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53452.jpg"
+    }
+  },
+  "wp-38": {
+    "heroImage": "/api/images/cache/meal-53073.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53073.jpg"
+    }
+  },
+  "wp-40": {
+    "heroImage": "/api/images/cache/meal-52947.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-52947.jpg"
+    }
+  },
+  "wp-50": {
+    "heroImage": "/api/images/cache/meal-53196.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53196.jpg"
+    }
+  },
+  "wp-48": {
+    "heroImage": "/api/images/cache/meal-53072.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-53072.jpg"
+    }
+  },
+  "wp-56": {
+    "heroImage": "/api/images/cache/meal-53278.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53278.jpg"
+    }
+  },
+  "wp-53": {
+    "heroImage": "/api/images/cache/meal-53027.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53027.jpg"
+    }
+  },
+  "wp-47": {
+    "heroImage": "/api/images/cache/meal-52865.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-52865.jpg"
+    }
+  },
+  "wp-51": {
+    "heroImage": "/api/images/cache/meal-53209.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53209.jpg"
+    }
+  },
+  "wp-55": {
+    "heroImage": "/api/images/cache/meal-53266.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53266.jpg"
+    }
+  },
+  "wp-54": {
+    "heroImage": "/api/images/cache/meal-52797.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-52797.jpg"
+    }
+  },
+  "wp-49": {
+    "heroImage": "/api/images/cache/meal-53214.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-53214.jpg"
+    }
+  },
+  "wp-52": {
+    "heroImage": "/api/images/cache/meal-53466.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-53466.jpg"
+    }
+  },
+  "wp-58": {
+    "heroImage": "/api/images/cache/meal-53133.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53133.jpg"
+    }
+  },
+  "wp-63": {
+    "heroImage": "/api/images/cache/meal-53345.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53345.jpg"
+    }
+  },
+  "wp-64": {
+    "heroImage": "/api/images/cache/meal-53107.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-53107.jpg"
+    }
+  },
+  "wp-61": {
+    "heroImage": "/api/images/cache/meal-52870.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-52870.jpg"
+    }
+  },
+  "wp-66": {
+    "heroImage": "/api/images/cache/meal-53379.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53379.jpg"
+    }
+  },
+  "wp-62": {
+    "heroImage": "/api/images/cache/meal-53547.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53547.jpg"
+    }
+  },
+  "wp-65": {
+    "heroImage": "/api/images/cache/meal-52840.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-52840.jpg"
+    }
+  },
+  "wp-60": {
+    "heroImage": "/api/images/cache/meal-52826.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-52826.jpg"
+    }
+  },
+  "wp-59": {
+    "heroImage": "/api/images/cache/meal-53317.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53317.jpg"
+    }
+  },
+  "wp-57": {
+    "heroImage": "/api/images/cache/meal-53373.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53373.jpg"
+    }
+  },
+  "wp-71": {
+    "heroImage": "/api/images/cache/meal-52810.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-52810.jpg"
+    }
+  },
+  "wp-70": {
+    "heroImage": "/api/images/cache/meal-53321.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53321.jpg"
+    }
+  },
+  "wp-68": {
+    "heroImage": "/api/images/cache/meal-52921.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-52921.jpg"
+    }
+  },
+  "wp-67": {
+    "heroImage": "/api/images/cache/meal-52832.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-52832.jpg"
+    }
+  },
+  "wp-72": {
+    "heroImage": "/api/images/cache/meal-52770.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-52770.jpg"
+    }
+  },
+  "wp-69": {
+    "heroImage": "/api/images/cache/meal-53555.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53555.jpg"
+    }
+  },
+  "wp-73": {
+    "heroImage": "/api/images/cache/meal-53293.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-53293.jpg"
+    }
+  },
+  "wp-76": {
+    "heroImage": "/api/images/cache/meal-53170.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-53170.jpg"
+    }
+  },
+  "wp-74": {
+    "heroImage": "/api/images/cache/meal-52872.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-52872.jpg"
+    }
+  },
+  "wp-75": {
+    "heroImage": "/api/images/cache/meal-53173.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53173.jpg"
+    }
+  },
+  "wp-83": {
+    "heroImage": "/api/images/cache/meal-53101.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53101.jpg"
+    }
+  },
+  "wp-86": {
+    "heroImage": "/api/images/cache/meal-53377.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53377.jpg"
+    }
+  },
+  "wp-82": {
+    "heroImage": "/api/images/cache/meal-53100.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53100.jpg"
+    }
+  },
+  "wp-77": {
+    "heroImage": "/api/images/cache/meal-53144.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53144.jpg"
+    }
+  },
+  "wp-78": {
+    "heroImage": "/api/images/cache/meal-53463.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53463.jpg"
+    }
+  },
+  "wp-85": {
+    "heroImage": "/api/images/cache/meal-53383.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-53383.jpg"
+    }
+  },
+  "wp-79": {
+    "heroImage": "/api/images/cache/meal-53281.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53281.jpg"
+    }
+  },
+  "wp-81": {
+    "heroImage": "/api/images/cache/meal-52874.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-52874.jpg"
+    }
+  },
+  "wp-80": {
+    "heroImage": "/api/images/cache/meal-53490.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53490.jpg"
+    }
+  },
+  "wp-84": {
+    "heroImage": "/api/images/cache/meal-52945.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-52945.jpg"
+    }
+  },
+  "wp-92": {
+    "heroImage": "/api/images/cache/meal-52827.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-52827.jpg"
+    }
+  },
+  "wp-93": {
+    "heroImage": "/api/images/cache/meal-53048.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53048.jpg"
+    }
+  },
+  "wp-87": {
+    "heroImage": "/api/images/cache/meal-52772.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-52772.jpg"
+    }
+  },
+  "wp-91": {
+    "heroImage": "/api/images/cache/meal-53191.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53191.jpg"
+    }
+  },
+  "wp-96": {
+    "heroImage": "/api/images/cache/meal-53243.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-53243.jpg"
+    }
+  },
+  "wp-94": {
+    "heroImage": "/api/images/cache/meal-53265.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53265.jpg"
+    }
+  },
+  "wp-89": {
+    "heroImage": "/api/images/cache/meal-53033.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53033.jpg"
+    }
+  },
+  "wp-90": {
+    "heroImage": "/api/images/cache/meal-53275.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53275.jpg"
+    }
+  },
+  "wp-95": {
+    "heroImage": "/api/images/cache/meal-52828.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-52828.jpg"
+    }
+  },
+  "wp-88": {
+    "heroImage": "/api/images/cache/meal-52966.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-52966.jpg"
+    }
+  },
+  "wp-101": {
+    "heroImage": "/api/images/cache/meal-53011.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53011.jpg"
+    }
+  },
+  "wp-102": {
+    "heroImage": "/api/images/cache/meal-53011.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-53011.jpg"
+    }
+  },
+  "wp-99": {
+    "heroImage": "/api/images/cache/meal-53263.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53263.jpg"
+    }
+  },
+  "wp-106": {
+    "heroImage": "/api/images/cache/meal-53067.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53067.jpg"
+    }
+  },
+  "wp-100": {
+    "heroImage": "/api/images/cache/meal-53252.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-53252.jpg"
+    }
+  },
+  "wp-104": {
+    "heroImage": "/api/images/cache/meal-53112.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53112.jpg"
+    }
+  },
+  "wp-103": {
+    "heroImage": "/api/images/cache/meal-53047.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53047.jpg"
+    }
+  },
+  "wp-105": {
+    "heroImage": "/api/images/cache/meal-52968.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-52968.jpg"
+    }
+  },
+  "wp-97": {
+    "heroImage": "/api/images/cache/meal-52806.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-52806.jpg"
+    }
+  },
+  "wp-98": {
+    "heroImage": "/api/images/cache/meal-53339.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53339.jpg"
+    }
+  },
+  "wp-109": {
+    "heroImage": "/api/images/cache/meal-53529.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-12.png",
+      "2": "/api/images/cache/prep-step-10.png",
+      "3": "/api/images/cache/meal-53529.jpg"
+    }
+  },
+  "wp-110": {
+    "heroImage": "/api/images/cache/meal-53419.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-10.png",
+      "2": "/api/images/cache/prep-step-6.png",
+      "3": "/api/images/cache/meal-53419.jpg"
+    }
+  },
+  "wp-116": {
+    "heroImage": "/api/images/cache/meal-53430.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-8.png",
+      "2": "/api/images/cache/prep-step-9.png",
+      "3": "/api/images/cache/meal-53430.jpg"
+    }
+  },
+  "wp-115": {
+    "heroImage": "/api/images/cache/meal-53496.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-5.png",
+      "2": "/api/images/cache/prep-step-8.png",
+      "3": "/api/images/cache/meal-53496.jpg"
+    }
+  },
+  "wp-114": {
+    "heroImage": "/api/images/cache/meal-52858.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-4.png",
+      "2": "/api/images/cache/prep-step-5.png",
+      "3": "/api/images/cache/meal-52858.jpg"
+    }
+  },
+  "wp-108": {
+    "heroImage": "/api/images/cache/meal-53475.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-2.png",
+      "2": "/api/images/cache/prep-step-12.png",
+      "3": "/api/images/cache/meal-53475.jpg"
+    }
+  },
+  "wp-111": {
+    "heroImage": "/api/images/cache/meal-53533.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-6.png",
+      "2": "/api/images/cache/prep-step-7.png",
+      "3": "/api/images/cache/meal-53533.jpg"
+    }
+  },
+  "wp-112": {
+    "heroImage": "/api/images/cache/meal-52818.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-7.png",
+      "2": "/api/images/cache/prep-step-3.png",
+      "3": "/api/images/cache/meal-52818.jpg"
+    }
+  },
+  "wp-107": {
+    "heroImage": "/api/images/cache/meal-53485.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53485.jpg"
+    }
+  },
+  "wp-113": {
+    "heroImage": "/api/images/cache/meal-53575.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-3.png",
+      "2": "/api/images/cache/prep-step-4.png",
+      "3": "/api/images/cache/meal-53575.jpg"
+    }
+  },
+  "wp-119": {
+    "heroImage": "/api/images/cache/meal-53052.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-1.png",
+      "2": "/api/images/cache/prep-step-2.png",
+      "3": "/api/images/cache/meal-53052.jpg"
+    }
+  },
+  "wp-117": {
+    "heroImage": "/api/images/cache/meal-53426.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-9.png",
+      "2": "/api/images/cache/prep-step-11.png",
+      "3": "/api/images/cache/meal-53426.jpg"
+    }
+  },
+  "wp-118": {
+    "heroImage": "/api/images/cache/meal-53497.jpg",
+    "steps": {
+      "1": "/api/images/cache/prep-step-11.png",
+      "2": "/api/images/cache/prep-step-1.png",
+      "3": "/api/images/cache/meal-53497.jpg"
+    }
+  }
+}

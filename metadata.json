@@ -1,0 +1,6 @@
+{
+  "name": "WorldPlate",
+  "description": "Mobile-first global recipe library with interactive world discovery, step-by-step cooking tutorials, timers, and photorealistic dish photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
